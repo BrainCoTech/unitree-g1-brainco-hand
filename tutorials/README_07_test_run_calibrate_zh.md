@@ -56,8 +56,8 @@ python ui_client/ui_client.py
 
 ### 5. 采集手眼标定数据
 先准备好棋盘格标定板。
-- 标定板支架: 我们提供与 Revo2 手腕同构[标定板支架](./tutorials/cad/calibration_bracket.STEP)3D打印文件，可自行打印。
-- 棋盘格标定板:请参照[标定板图](./tutorials/cad/calibration_27x27.pdf)自行设计，固定在标定板支架上
+- 标定板支架: 我们提供与 Revo2 手腕同构[标定板支架](./cad/calibration_bracket.STEP)3D打印文件，可自行打印。
+- 棋盘格标定板:请参照[标定板图](./cad/calibration_27x27.pdf)自行设计，固定在标定板支架上
 组装后可直接替换 Revo2 双手完成标定。
 
 <p align="center">

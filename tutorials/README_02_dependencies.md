@@ -8,7 +8,7 @@ conda activate g1brainco
 ## Install Dependencies in Conda
 ```sh
 # For arm motion control
-conda install pinocchio -c conda-forge
+conda install pinocchio=3.0.0 -c conda-forge
 pip install meshcat transitions
 
 # For building ROS 2 in Conda
