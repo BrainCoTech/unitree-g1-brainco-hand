@@ -9,7 +9,7 @@ VERSION_FILE="${SCRIPT_DIR}/VERSION"
 # Configuration
 OS_TYPE=$(uname -s)
 ARCH=$(uname -m)
-LIB_VERSION="v2.0.6"
+LIB_VERSION="v2.2.1"
 BASE_URL="https://app.brainco.cn/universal/bc-stark-sdk/libs/${LIB_VERSION}"
 
 # Colorful echo functions

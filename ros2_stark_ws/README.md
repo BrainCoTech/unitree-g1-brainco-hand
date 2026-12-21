@@ -17,13 +17,18 @@ ros2_stark_ws/dist
 The controller compiles and links against this single downloaded SDK copy so
 that the C header and runtime library cannot drift to different versions.
 
-The downloader selects SDK **2.0.6** for Linux ARM64/x86_64, macOS
+The downloader selects SDK **2.2.1** for Linux ARM64/x86_64, macOS
 ARM64/x86_64 (universal), and Windows x64. Rerun `./download-lib.sh` and
 clean/rebuild the workspace when upgrading an existing installation.
 
 Each archive includes the matching header, shared library, and MIT license.
 The Linux ARM64 archive's SHA-256 is
-`907907f8572858b6e38d4e2b5cb1a33efa5b59a1fe4795930f206fa8f1b3bd10`.
+`f04c5558c982bc10c73137d5c263321e187791543e1db191d4e98f18f47fc77d`.
+
+The SDK 2.2.1 Python wheel requires Python 3.9 or later. On a G1 with
+Python 3.8, use the Linux ARM64 C library for the ROS 2 controller or a
+`ctypes` integration.
+
 Revo2Touch uses `STARK_HARDWARE_TYPE_REVO2_TOUCH` (`11`); the legacy value `4`
 now identifies Revo1AdvancedTouch. The node uses the status-returning API to
 log touch-enable failures. Success confirms the transport
